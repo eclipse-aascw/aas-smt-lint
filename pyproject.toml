@@ -10,7 +10,7 @@ build-backend = "setuptools.build_meta"
 name = "aas-smt-lint"
 # NOTE (mristin):
 # Do not forget to sync with __init__.py!
-version = "1.0.0rc1"
+version = "1.0.0rc2"
 
 description = "Assess automatically the quality of AAS Submodel Templates."
 readme = "README.rst"
@@ -50,7 +50,11 @@ dev = [
     "reuse==6.3.0",
     # NOTE (mristin):
     # We pin asttokens below 3 to stay compatible with icontract.
-    "asttokens==2.4.1"
+    "asttokens==2.4.1",
+    # NOTE (mristin):
+    # We use tomli instead of tomllib to read pyproject.toml since Python 3.10
+    # lacks tomllib.
+    "tomli==2.5.0"
 ]
 
 impact_analysis = [

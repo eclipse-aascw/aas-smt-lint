@@ -66,6 +66,14 @@ You can now run ``aas-smt-lint`` (see ``--help`` section below).
 
 .. Help ends: aas-smt-lint --help
 
+Changelog
+=========
+See `CHANGELOG.rst`_.
+
+.. _CHANGELOG.rst: https://github.com/eclipse-aascw/aas-smt-lint/blob/main/CHANGELOG.rst
+
 Contributing
 ============
-See [CONTRIBUTING.rst](CONTRIBUTING.rst).
+See `CONTRIBUTING.rst`_.
+
+.. _CONTRIBUTING.rst: https://github.com/eclipse-aascw/aas-smt-lint/blob/main/CONTRIBUTING.rst
