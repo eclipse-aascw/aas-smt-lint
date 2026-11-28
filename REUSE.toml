@@ -7,7 +7,7 @@ version = 1
 # Prose and metadata where a header would end up in the rendered output
 # (e.g., README shown on PyPI and GitHub).
 [[annotations]]
-path = ["AUTHORS", "README.rst", "CONTRIBUTING.rst"]
+path = ["AUTHORS", "README.rst", "CONTRIBUTING.rst", "CHANGELOG.rst"]
 precedence = "aggregate"
 SPDX-FileCopyrightText = "2025 aas-smt-lint AUTHORS"
 SPDX-License-Identifier = "MIT"
